@@ -145,3 +145,5 @@ node scripts/validate-qsh-form.mjs SKILL.md
 ## 许可证
 
 GPL-3.0-only，见 [LICENSE](LICENSE)。
+
+QuantSkills 发布维护者为 [abgyjaguo](https://github.com/abgyjaguo)。原作者与模型说明见 [SKILL.md](SKILL.md)。

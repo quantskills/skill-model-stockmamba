@@ -69,3 +69,5 @@ node scripts/validate-qsh-form.mjs SKILL.md
 ## License
 
 GPL-3.0-only. See [LICENSE](LICENSE).
+
+[abgyjaguo](https://github.com/abgyjaguo) maintains the QuantSkills release. See [SKILL.md](SKILL.md) for the original maintainer and model details.
